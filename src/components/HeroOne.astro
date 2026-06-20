@@ -1,0 +1,71 @@
+---
+// Hero.astro
+---
+<section class="bg-gray-50 py-10 md:py-24">
+  <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">  
+    
+    <!-- Left Side: Copy -->
+    <div class="space-y-6 text-center md:text-left flex flex-col items-center md:items-start">
+      <div class="inline-flex items-center gap-2 text-sl font-semibold text-gray-500 uppercase tracking-wide">
+        Enrollment Open 2026–2027
+      </div>
+      
+      <h1 class="text-3xl md:text-5xl font-extrabold text-gray-900 leading-[1.1]">
+        American Online School <span class="text-green-600"> Designed For You</span>
+      </h1>
+      
+      <p class="text-lg text-gray-600 leading-relaxed">
+        An accredited American education designed around each student’s goals, pace, and future pathways. <span class="hidden md:inline-flex">(Flexible • Accredited • Personalized)</span>
+      </p>
+
+      <img src="/new-strip.avif" alt="Accreditation badges" class="h-7 md:h-10 w-auto" />
+
+      <div class="flex flex-wrap gap-4 justify-center md:justify-start w-full">
+        <button class="bg-green-600 text-white px-8 py-4 rounded-xl font-bold hover:bg-gray-800 transition shadow-lg w-fit md:w-auto">
+          Book Free Demo
+        </button>
+      </div>
+
+      <div class="flex flex-col md:flex-row items-center gap-3 pt-4 text-center md:text-left">
+        <div class="flex -space-x-3">
+          <div class="w-10 h-10 rounded-full bg-yellow-200 border-2 border-white"></div>
+          <div class="w-10 h-10 rounded-full bg-orange-300 border-2 border-white"></div>
+          <div class="w-10 h-10 rounded-full bg-pink-400 border-2 border-white"></div>
+        </div>
+        <p class="text-sm text-gray-600">
+          <strong>Fully Accredited & Globally Recognized.</strong><br/> 
+          Trusted by students and families worldwide.
+        </p>
+      </div>
+    </div>
+
+    <!-- Right Side: Hero Image & Cards -->
+    <div class="relative mt-8 md:mt-0">
+      <img 
+        src="/hero-001.png" 
+        alt="School environment" 
+        class="w-full h-[300px] md:h-[500px] object-cover rounded-[2rem] shadow-2xl"
+      />
+
+      <!-- Cards Container -->
+      <div class="absolute inset-0 pointer-events-none">
+        
+        <!-- Revenue Card -->
+        <div class="absolute -top-4 -right-4 md:-top-6 md:-right-6 bg-gradient-to-br from-pink-500 to-rose-400 p-4 md:p-6 rounded-3xl shadow-xl pointer-events-auto text-white w-fit md:w-fit">
+          <p class="text-[10px] md:text-xs uppercase font-bold tracking-wider opacity-90">Globally Trusted</p>
+          <div class="flex items-center gap-2">
+            <h3 class="text-lg md:text-2xl font-bold">15,000+</h3>
+            <span class="bg-white/20 text-white text-[9px] px-1.5 py-0.5 rounded-full font-bold">Students</span>
+          </div>
+        </div>
+
+        <!-- Freedom Score Card -->
+        <div class="absolute -bottom-8 -left-4 md:-bottom-10 md:-left-6 bg-gradient-to-br from-indigo-500 to-purple-600 p-4 md:p-6 rounded-3xl shadow-xl pointer-events-auto w-fit md:w-fit text-white">
+          <h3 class="text-2xl md:text-4xl font-bold">190+</h3>
+          <p class="text-[10px] md:text-sm font-bold opacity-90">Countries</p>
+          <p class="text-[9px] md:text-xs mt-1 opacity-80 leading-tight">600+ Teachers</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
