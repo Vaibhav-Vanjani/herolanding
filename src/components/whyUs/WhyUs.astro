@@ -1,0 +1,77 @@
+---
+const whyUs = [
+  { label: "Curriculum", isValue: "100% International curriculum", otherOnlineValue: "Old traditional methods" },
+  { label: "Teachers", isValue: "600+ Certified International Teachers", otherOnlineValue: "Limited and unverified" },
+  { label: "Learning approach", isValue: "Personalized For Every Child", otherOnlineValue: "One-size-fits-all" },
+  { label: "Class format", isValue: "Live and Interactive In Real Time", otherOnlineValue: "Pre-recorded videos only" },
+  { label: "Assessments", isValue: "Continuous and Ongoing", otherOnlineValue: "No structured assessments" },
+  { label: "Environment", isValue: "Safe and Comfortable From Home", otherOnlineValue: "Unmonitored online spaces" },
+  { label: "Skills", isValue: "Future-ready: AI, Global, Digital", otherOnlineValue: "Outdated skill sets" },
+  { label: "Schedule", isValue: "Fully Flexible, Learn Anytime", otherOnlineValue: "Fixed rigid timings" },
+  { label: "Personal Counseling", isValue: "Career Counseling", otherOnlineValue: "No personalized guidance" },
+  { label: "On-Demand PTMs", isValue: "Regular Parent-Teacher Meetings", otherOnlineValue: "PTMs restricted to term ends" },
+  { label: "Transfer Without Academic Gap", isValue: "Seamless Credit Transfer", otherOnlineValue: "No credit transfer, academic gap" },
+  { label: "Student Clubs & Activities", isValue: "Student engagement interactions and global peer networking", otherOnlineValue: "Limited or no extracurricular interactions" },
+  { label: "Student Athletes Support", isValue: "Flexible Schedule Balancing Academic and Training", otherOnlineValue: "Rigid Academic Structure" },
+  { label: "Adult Learning", isValue: "Flexible learning pathways for skill development", otherOnlineValue: "Limited adult learning support" },
+  { label: "Flexible fee structure", isValue: "Multiple Payment links & Plans", otherOnlineValue: "Fixed or less adaptable fee structure" },
+  { label: "Sibling Discounts", isValue: "Special Fee benefits for families enrolling multiple children", otherOnlineValue: "Fewer family-oriented fee benefits" },
+  { label: "Community", isValue: "Global Student Network", otherOnlineValue: "No community support" },
+];
+---
+<section id="why-us" class="bg-slate-50 py-16 px-4">
+    
+    <header class="text-center mb-12">
+      <h2 class="text-4xl md:text-5xl font-bold tracking-tighter text-slate-900 mb-4">
+        Why Parents Choose <span class="text-blue-700">International Schooling?</span>
+      </h2>
+      <p class="md:text-center px-80">A clearer side-by-side comparison of what your child actually gets with International Schooling compared with other online schools.</p>
+    </header>
+
+    <div class="max-w-4xl mx-auto">
+  
+
+    <!-- Column Headers -->
+    <div class="grid grid-cols-2 gap-4 max-w-3xl mx-auto mb-6 px-4 text-center">
+      <div class="text-slate-500 text-xm font-bold uppercase tracking-widest">Other Online Schools</div>
+      <div class="text-emerald-600 text-xm font-bold uppercase tracking-widest">International Schooling</div>
+    </div>
+
+    <!-- Scrollable container -->
+    <div class="h-[600px] space-y-10 pr-2 scrollbar-thin">
+      {whyUs.map((item) => (
+        <div class="relative flex flex-col md:flex-row bg-white rounded-2xl border border-slate-200 shadow-sm mx-auto w-full max-w-3xl">
+          
+          <!-- Central Badge -->
+          <div class="absolute left-1/2 -top-3 -translate-x-1/2 z-10">
+            <span class="bg-blue-600 text-white text-[14px] uppercase tracking-wider font-bold px-4 py-1 rounded-full shadow-md border border-white">
+              {item.label}
+            </span>
+          </div>
+
+          <!-- Problem: Left Side -->
+          <div class="flex-1 p-6 bg-red-50 border-b md:border-b-0 md:border-r border-slate-100 flex items-center gap-4 pt-8">
+            <span class="text-xl flex-shrink-0">❌</span>
+            <p class="text-slate-500 text-lg font-medium leading-tight">
+              {item.otherOnlineValue}
+            </p>
+          </div>
+
+          <!-- Solution: Right Side -->
+          <div class="flex-1 p-6 bg-emerald-50/50 flex items-center gap-4 pt-8">
+            <span class="text-xl flex-shrink-0">✅</span>
+            <p class="text-emerald-900 text-lg font-bold leading-tight">
+              {item.isValue}
+            </p>
+          </div>
+          
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+
+<style>
+  .scrollbar-thin::-webkit-scrollbar { width: 4px; }
+  .scrollbar-thin::-webkit-scrollbar-thumb { background: #e2e8f0; border-radius: 10px; }
+</style>
