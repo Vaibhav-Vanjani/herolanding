@@ -1,0 +1,521 @@
+---
+const STATS = [
+  { value: "15,000+", label: "Students Empowered", sub: "Global alumni network" },
+  { value: "190+", label: "University Pathways", sub: "Worldwide admissions" },
+  { value: "600+", label: "Certified Teachers", sub: "Vetted digital educators" },
+  { value: "80+", label: "Special Educators", sub: "Inclusive learning support" },
+];
+
+const BADGES = [
+  {
+    label: "Globally Trusted",
+    sub: "Worldwide Recognition",
+    icon: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>`,
+  },
+  {
+    label: "Quality Assured",
+    sub: "Verified Standards",
+    icon: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>`,
+  },
+  {
+    label: "Internationally Recognized",
+    sub: "Global Acceptance",
+    icon: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2z"/></svg>`,
+  },
+];
+---
+
+<section class="accred-root" id="accreditation" aria-label="Accreditation and Impact">
+  <div class="accred-bg-grid"></div>
+  <div class="accred-inner">
+    
+    <div class="accred-header">
+      <h2 class="accred-h2">
+        <span class="blue-gradient-text">Fully Accredited &amp;</span>
+        <span class="muted-gray-text">Globally Recognized.</span>
+      </h2>
+      <p class="ps-sub">
+       When it comes to your child's future, recognition matters. <br class="hidden md:block" /> International Schooling is accredited and approved by globally respected organizations trusted by universities worldwide.
+      </p>
+    </div>
+
+    <div class="trust-badges-row">
+      {
+        BADGES.map(({ label, sub, icon }) => (
+          <div class="trust-badge-card">
+            <div class="badge-icon-frame" set:html={icon} />
+            <div class="badge-label-group">
+              <span class="badge-top-caption">{sub}</span>
+              <span class="badge-main-title">{label}</span>
+            </div>
+          </div>
+        ))
+      }
+    </div>
+
+    <div class="metrics-bento">
+      {
+        STATS.map(({ value, label }) => (
+          <div class="bento-card">
+            <span class="bento-val">{value}</span>
+            <span class="bento-label">{label}</span>
+          </div>
+        ))
+      }
+    </div>
+
+    <div class="accred-verify-row">
+      <div class="accred-verify-card">
+        <div class="verify-check-icon">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        </div>
+        <p class="verify-text">Fully Accredited by NEASC, WASC &amp; Cognia, USA</p>
+      </div>
+      <div class="accred-verify-card">
+        <div class="verify-check-icon">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        </div>
+        <p class="verify-text">Approved by the College Board and the NCAA</p>
+      </div>
+    </div>
+
+    <div class="marquee-viewport">
+      <div class="marquee-fade-left"></div>
+      <div class="marquee-fade-right"></div>
+      <div class="marquee-track">
+        <div class="marquee-node">
+          <img src="/new-strip.avif" alt="NEASC, WASC, Cognia Certification Seals" width="700" height="60" loading="lazy" />
+        </div>
+        <div class="marquee-node">
+          <img src="/second-strip-360w.avif" alt="NCAA, College Board, CID Approvals" width="900" height="70" loading="lazy" />
+        </div>
+        <div class="marquee-node" aria-hidden="true">
+          <img src="/new-strip.avif" alt="NEASC, WASC, Cognia Certification Seals" width="700" height="60" loading="lazy" />
+        </div>
+        <div class="marquee-node" aria-hidden="true">
+          <img src="/second-strip-360w.avif" alt="NCAA, College Board, CID Approvals" width="900" height="70" loading="lazy" />
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .accred-root {
+    --slate-950: #090d16;
+    --slate-900: #0f172a;
+    --slate-800: #1e293b;
+    --slate-600: #475569;
+    --slate-400: #94a3b8;
+    --slate-200: #e2e8f0;
+    --brand-blue: #2563eb;
+    --brand-blue-accent: #3b82f6;
+    --brand-glow: rgba(59, 130, 246, 0.15);
+    --emerald-primary: #10b981;
+    --card-bg: #ffffff;
+    
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    background-color: #f8fafc;
+    overflow: hidden;
+    position: relative;
+    box-sizing: border-box;
+    /* min-height: 100vh; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 0;
+  }
+
+  .accred-bg-grid {
+    position: absolute;
+    inset: 0;
+    background-image: 
+      linear-gradient(rgba(15, 23, 42, 0.015) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(15, 23, 42, 0.015) 1px, transparent 1px);
+    background-size: 40px 40px;
+    background-position: center top;
+    mask-image: radial-gradient(ellipse 60% 50% at 50% 50%, #000 40%, transparent 100%);
+    -webkit-mask-image: radial-gradient(ellipse 60% 50% at 50% 50%, #000 40%, transparent 100%);
+    pointer-events: none;
+    z-index: 1;
+  }
+
+  .accred-inner {
+    width: 100%;
+    max-width: 1280px;
+    padding: 0 1.5rem;
+    position: relative;
+    z-index: 10;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: clamp(1.5rem, 3.5vh, 2.5rem); 
+  }
+
+  /* ================= MODERN HEADER ================= */
+  .accred-header {
+    text-align: center;
+    margin: 0 auto;
+  }
+
+  .accred-h2 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(2rem, 3.8vw, 3rem);
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -0.04em;
+    margin: 0 0 0.75rem 0;
+    color: var(--slate-950);
+  }
+  
+  .blue-gradient-text {
+    color: #0f172a;
+  }
+
+  .muted-gray-text {
+    color: #1d4ed8;
+    padding-left: 0.25rem;
+  }
+
+  .ps-sub {
+    font-size: clamp(0.95rem, 1.1vw, 1.1rem);
+    font-weight: 400;
+    color: var(--slate-600);
+    line-height: 1.5;
+    margin: 0;
+    padding: 0 10rem;
+  }
+
+  /* ================= TRUST BADGES (DESKTOP) ================= */
+  .trust-badges-row {
+    display: flex;
+    justify-content: center;
+    gap: 1.25rem;
+    flex-wrap: wrap;
+    width: 100%;
+  }
+
+  .trust-badge-card {
+    background: var(--card-bg);
+    border: 1px solid var(--slate-200);
+    box-shadow: 0 10px 25px -12px rgba(15, 23, 42, 0.05);
+    padding: 0.85rem 1.25rem;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    width: fit-content;
+  }
+
+  .badge-icon-frame {
+    width: 38px; height: 38px;
+    border-radius: 10px;
+    background: var(--brand-blue);
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .badge-icon-frame :global(svg) {
+    width: 18px;
+    height: 18px;
+  }
+
+  .badge-label-group {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+  }
+
+  .badge-top-caption {
+    font-size: 0.65rem;
+    font-weight: 700;
+    color: var(--slate-400);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+
+  .badge-main-title {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--slate-900);
+    letter-spacing: -0.01em;
+  }
+
+  /* ================= BENTO METRICS ================= */
+  .metrics-bento {
+    display: grid;
+    grid-template-columns: repeat(4, max-content);
+    justify-content: center; 
+    gap: 1.25rem;
+  }
+
+  .bento-card {
+    background: #ffffff;
+    border: 1px solid rgba(37, 99, 235, 0.35);
+    padding: 1.5rem 2rem;
+    border-radius: 20px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    box-shadow: 0 15px 35px -15px rgba(37, 99, 235, 0.06);
+  }
+
+  .bento-val {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(2rem, 2.8vw, 2.5rem);
+    font-weight: 700;
+    color: var(--slate-950);
+    line-height: 1;
+    letter-spacing: -0.03em;
+    margin-bottom: 0.5rem;
+    z-index: 2;
+  }
+
+  .bento-label {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--slate-900);
+    margin-bottom: 0.15rem;
+    z-index: 2;
+    white-space: nowrap;
+  }
+
+  /* ================= VERIFICATION STRIPS ================= */
+  .accred-verify-row {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+  }
+
+  .accred-verify-card {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    background: rgba(16, 185, 129, 0.04);
+    padding: 0.5rem 1.15rem;
+    border-radius: 99px;
+    border: 1px solid rgba(16, 185, 129, 0.15);
+  }
+
+  .verify-check-icon {
+    width: 18px; height: 18px;
+    background: var(--emerald-primary);
+    color: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .verify-check-icon :global(svg) {
+    width: 10px; height: 10px;
+  }
+
+  .verify-text {
+    font-size: 0.88rem;
+    color: var(--slate-900);
+    font-weight: 600;
+    margin: 0;
+  }
+
+  /* ================= AUTOMATED LOGO MARQUEE ================= */
+  .marquee-viewport {
+    position: relative;
+    width: 100vw;
+    left: 50%;
+    transform: translateX(-50%);
+    overflow: hidden;
+    padding: 1.5rem 0;
+    background: #ffffff;
+    border-block: 1px solid var(--slate-200);
+  }
+
+  .marquee-fade-left,
+  .marquee-fade-right {
+    position: absolute;
+    top: 0; bottom: 0;
+    width: 150px;
+    z-index: 5;
+    pointer-events: none;
+  }
+  .marquee-fade-left { left: 0; background: linear-gradient(90deg, #f8fafc 0%, transparent 100%); }
+  .marquee-fade-right { right: 0; background: linear-gradient(-90deg, #f8fafc 0%, transparent 100%); }
+
+  .marquee-track {
+    display: flex;
+    width: max-content;
+    align-items: center;
+    gap: 5rem;
+    animation: continuousLinearScroll 25s linear infinite;
+  }
+
+  @keyframes continuousLinearScroll {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+  }
+
+  .marquee-node {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .marquee-track img {
+    height: 38px;
+    width: auto;
+    object-fit: contain;
+  }
+
+  /* ================= RESPONSIVE DESIGN FOR TABLETS ================= */
+  @media (max-width: 992px) {
+    /* .accred-root {
+      padding: 4rem 0;
+    } */
+    .metrics-bento { 
+      grid-template-columns: repeat(2, 1fr); 
+      max-width: 600px;
+      margin: 0 auto;
+      gap: 1rem; 
+    }
+    .ps-sub {
+      padding: 0 2rem;
+    }
+  }
+
+  /* ================= MOBILE REENGINEERING WITH HYBRID ROW MATRIX ================= */
+  @media (max-width: 768px) {
+    .accred-inner {
+      gap: 1.75rem; 
+      padding: 0 1rem;
+    }
+
+    .accred-h2 {
+      font-size: 1.85rem;
+      line-height: 1.2;
+    }
+    
+    .blue-gradient-text,
+    .muted-gray-text {
+      display: block;
+      padding-left: 0;
+    }
+
+    .ps-sub {
+      font-size: 0.925rem;
+      padding: 0;
+      margin-top: 0.5rem;
+    }
+
+    /* FIX: Badges configuration: 2 in first row, 1 centered below */
+    .trust-badges-row { 
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, max-content));
+      justify-content: center;
+      gap: 0.5rem;
+      width: 100%;
+      box-sizing: border-box;
+    }
+
+    /* Force the third child item to break line and span full row width footprint */
+    .trust-badges-row .trust-badge-card:nth-child(3) {
+      grid-column: span 2;
+      justify-self: center;
+      width: max-content;
+    }
+
+    .trust-badge-card {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      padding: 0.55rem 0.75rem;
+      gap: 0.5rem;
+      border-radius: 12px;
+      box-sizing: border-box;
+    }
+
+    .badge-icon-frame {
+      width: 30px;
+      height: 30px;
+      border-radius: 6px;
+    }
+    
+    .badge-icon-frame :global(svg) {
+      width: 14px;
+      height: 14px;
+    }
+
+    .badge-top-caption {
+      font-size: 0.58rem;
+      letter-spacing: 0.02em;
+    }
+
+    .badge-main-title {
+      font-size: 0.78rem; 
+      line-height: 1.1;
+    }
+
+    /* Bento Metrics System */
+    .metrics-bento { 
+      grid-template-columns: repeat(2, minmax(0, 1fr)); 
+      width: 100%;
+      gap: 0.65rem; 
+    }
+
+    .bento-card {
+      padding: 1.15rem 0.5rem;
+      border-radius: 14px;
+    }
+
+    .bento-val {
+      font-size: 1.75rem;
+    }
+
+    .bento-label {
+      font-size: 0.8rem;
+      white-space: normal;
+      line-height: 1.2;
+    }
+
+    /* Verification Sub-Strips */
+    .accred-verify-row { 
+      flex-direction: column; 
+      gap: 0.5rem; 
+    }
+
+    .accred-verify-card {
+      padding: 0.6rem 0.85rem;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+    }
+
+    .verify-text {
+      font-size: 0.8rem;
+    }
+
+    /* Marquee Setup Modifications */
+    .marquee-viewport {
+      padding: 1rem 0;
+    }
+    .marquee-track {
+      gap: 2.5rem;
+    }
+    .marquee-track img {
+      height: 26px;
+    }
+    .marquee-fade-left,
+    .marquee-fade-right {
+      width: 40px;
+    }
+  }
+</style>

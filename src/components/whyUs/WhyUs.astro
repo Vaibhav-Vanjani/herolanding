@@ -20,54 +20,48 @@ const whyUs = [
 ];
 ---
 <section id="why-us" class="bg-slate-50 py-16 px-4">
-    
-    <header class="text-center mb-12">
-      <h2 class="text-4xl md:text-5xl font-bold tracking-tighter text-slate-900 mb-4">
-        Why Parents Choose <span class="text-blue-700">International Schooling?</span>
-      </h2>
-      <p class="md:text-center px-80">A clearer side-by-side comparison of what your child actually gets with International Schooling compared with other online schools.</p>
-    </header>
+  <header class="text-center mb-12">
+    <h2 class="text-4xl md:text-5xl font-bold tracking-tighter text-slate-900 mb-4">
+      Why Parents Choose <span class="text-blue-700">International Schooling?</span>
+    </h2>
+    <p class="md:text-center lg:px-80">A clearer side-by-side comparison of what your child actually gets with International Schooling compared with other online schools.</p>
+  </header>
 
-    <div class="max-w-4xl mx-auto">
-  
+  <div class="max-w-4xl mx-auto space-y-10">
+    {whyUs.map((item) => (
+      <div class="relative flex flex-col md:flex-row bg-white rounded-2xl border border-slate-200 shadow-sm mx-auto w-full max-w-3xl">
+        
+        <!-- Central Badge -->
+        <div class="absolute left-1/2 -top-3 -translate-x-1/2 z-20">
+          <span class="bg-blue-600 text-white text-[14px] uppercase tracking-wider font-bold px-4 py-1 rounded-full shadow-md border border-white whitespace-nowrap">
+            {item.label}
+          </span>
+        </div>
 
-    <!-- Column Headers -->
-    <div class="grid grid-cols-2 gap-4 max-w-3xl mx-auto mb-6 px-4 text-center">
-      <div class="text-slate-500 text-xm font-bold uppercase tracking-widest">Other Online Schools</div>
-      <div class="text-emerald-600 text-xm font-bold uppercase tracking-widest">International Schooling</div>
-    </div>
-
-    <!-- Scrollable container -->
-    <div class="h-[600px] space-y-10 pr-2 scrollbar-thin">
-      {whyUs.map((item) => (
-        <div class="relative flex flex-col md:flex-row bg-white rounded-2xl border border-slate-200 shadow-sm mx-auto w-full max-w-3xl">
-          
-          <!-- Central Badge -->
-          <div class="absolute left-1/2 -top-3 -translate-x-1/2 z-10">
-            <span class="bg-blue-600 text-white text-[14px] uppercase tracking-wider font-bold px-4 py-1 rounded-full shadow-md border border-white">
-              {item.label}
-            </span>
-          </div>
-
-          <!-- Problem: Left Side -->
-          <div class="flex-1 p-6 bg-red-50 border-b md:border-b-0 md:border-r border-slate-100 flex items-center gap-4 pt-8">
+        <!-- Problem: Left Side -->
+        <div class="flex-1 p-4 pt-5 bg-red-50 border-b md:border-b-0 md:border-r border-slate-100 relative">
+          <div class="text-[14px] uppercase font-black text-red-400 mb-2 tracking-widest">Other Online Schools</div>
+          <div class="flex items-center gap-4">
             <span class="text-xl flex-shrink-0">❌</span>
             <p class="text-slate-500 text-lg font-medium leading-tight">
               {item.otherOnlineValue}
             </p>
           </div>
+        </div>
 
-          <!-- Solution: Right Side -->
-          <div class="flex-1 p-6 bg-emerald-50/50 flex items-center gap-4 pt-8">
+        <!-- Solution: Right Side -->
+        <div class="flex-1 p-4 pt-5 bg-emerald-50/50 relative">
+          <div class="text-[14px] uppercase font-black text-emerald-600 mb-2 tracking-widest">International Schooling</div>
+          <div class="flex items-center gap-4">
             <span class="text-xl flex-shrink-0">✅</span>
             <p class="text-emerald-900 text-lg font-bold leading-tight">
               {item.isValue}
             </p>
           </div>
-          
         </div>
-      ))}
-    </div>
+        
+      </div>
+    ))}
   </div>
 </section>
 
